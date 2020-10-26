@@ -15,6 +15,7 @@
 - [브랜치&커밋 스타일 가이드](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98&%EC%BB%A4%EB%B0%8B-%EC%A0%84%EB%9E%B5)
 - [이슈 템플릿](https://github.com/boostcamp-2020/IssueTracker-7/blob/master/.github/ISSUE_TEMPLATE/feature_request.md)
 - [풀리퀘스트 템플릿](https://github.com/boostcamp-2020/IssueTracker-7/blob/master/.github/PULL_REQUEST_TEMPLATE.md)
+- [스프린트 회의 로그 템플릿](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%A1%9C%EA%B7%B8-%ED%85%9C%ED%94%8C%EB%A6%BF)
 - 스크럼 템플릿
 - wrap-up 템플릿
 
