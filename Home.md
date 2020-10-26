@@ -2,8 +2,8 @@
 설명
 
 ## Plans
-- 기획제안서
-- 화면기획서
+- 기획제안서 // 기획서가 이미 있어서 이건 패스할까요?
+- 화면기획서 // 기획서가 이미 있어서 이건 패스할까요?
 - [제품백로그](https://docs.google.com/spreadsheets/d/1mTmKziaLahZUGJlxEswWR5Zc7ixEie7PU8vgeAZcmvk/edit#gid=2044624406)
 
 ## Rules
