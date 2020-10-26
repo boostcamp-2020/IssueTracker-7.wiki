@@ -13,8 +13,8 @@
 
 ## Style Guides
 - [브랜치&커밋 스타일 가이드](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98&%EC%BB%A4%EB%B0%8B-%EC%A0%84%EB%9E%B5)
-- 이슈 템플릿
-- 풀리퀘스트 템플릿
+- [이슈 템플릿](https://github.com/boostcamp-2020/IssueTracker-7/blob/master/.github/ISSUE_TEMPLATE/feature_request.md)
+- [풀리퀘스트 템플릿](https://github.com/boostcamp-2020/IssueTracker-7/blob/master/.github/PULL_REQUEST_TEMPLATE.md)
 - 스크럼 템플릿
 - wrap-up 템플릿
 
