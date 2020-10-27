@@ -26,7 +26,6 @@
 | 2주차 |   |    |
 | 3주차 |   |    |
 
-General Meeting Logs // <- 기획회의인데 생략할까요 ?
 
 ## Daily Scrum & Wrap-up
 
