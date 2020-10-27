@@ -7,7 +7,7 @@
 
 ## Rules
 - [그라운드 룰](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- 스크럼 규칙
+- [스크럼 규칙](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B7%9C%EC%B9%99)
 - [브랜치 전략 & CI/CD](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5-&-CI-CD)
 
 ## Style Guides
