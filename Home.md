@@ -37,6 +37,9 @@
 | 2020/10/26 | -   | 링크   |
 | 2020/10/27 | 🔥[ log](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  |    |
 | 2020/10/28 |   |    |
+| 2020/10/29 |   |    |
+| 2020/10/30 |   |    |
+| 2020/10/31 |   |    |
 
 - scrum: 매일 아침 (어제 한 일/오늘 할 일)
 - wrap-up: 매일 퇴근 전 (오늘 하루 회고)
