@@ -31,3 +31,7 @@
 - 1. non-escaping closure 로 선언한 completionhandler 를 escaping closure 에(URLsession 의 콜백블록같은) 넣으면 Escaping closure captures non-escaping parameter 'completionHandler' 라면서 컴파일 에러가 뜬다.
 - 2. completionhandler 를 optional 로 선언해주면 자동으로 escaping 이 붙는다.
 - 3. [스택오버플로 링크](https://stackoverflow.com/questions/39618803/swift-optional-escaping-closure-parameter/39846519#39846519)
+
+- **Property Wrapper**
+- [링크](https://unnnyong.me/2020/05/11/swift-property-wrapper-%EA%B7%B8%EB%A6%AC%EA%B3%A0-userdefaults%EC%97%90%EC%84%9C%EC%9D%98-%ED%99%9C%EC%9A%A9/)
+
