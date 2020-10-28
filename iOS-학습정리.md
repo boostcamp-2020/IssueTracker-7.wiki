@@ -30,3 +30,8 @@
     위 글에 따르면 token key 는 임시값이기 때문에 UserDefaults 에 넣어도 될 것 같기도 함.
 
 ## 2020/10/28
+
+- **escaping closure 꿀팁**
+- non-escaping closure 로 선언한 completionhandler 를 escaping closure 에(URLsession 의 콜백블록같은) 넣으면 Escaping closure captures non-escaping parameter 'completionHandler' 라면서 컴파일 에러가 뜸.
+- completionhandler 를 optional 로 선언해주면 자동으로 escaping 이 붙음
+- [https://stackoverflow.com/questions/39618803/swift-optional-escaping-closure-parameter/39846519#39846519](https://stackoverflow.com/questions/39618803/swift-optional-escaping-closure-parameter/39846519#39846519)
