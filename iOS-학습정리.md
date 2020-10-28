@@ -34,4 +34,5 @@
 
 - **Property Wrapper**
 - [링크](https://unnnyong.me/2020/05/11/swift-property-wrapper-%EA%B7%B8%EB%A6%AC%EA%B3%A0-userdefaults%EC%97%90%EC%84%9C%EC%9D%98-%ED%99%9C%EC%9A%A9/)
+- Property wrapper 를 활용하면 여러 class 혹은 struct 에서 반복적으로 해줘야하는 랩핑을 통일할 수가 있다.
 
