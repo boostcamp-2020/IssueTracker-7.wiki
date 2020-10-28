@@ -35,7 +35,7 @@
 | date   |      scrum      |  wrap-up |
 |----------|:-------------:|------:|
 | 2020/10/26 | -   | 링크   |
-| 2020/10/27 | 🔥[ log](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  |    |
+| 2020/10/27 | 🔥[ log](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#20201027)  |    |
 | 2020/10/28 |   |    |
 | 2020/10/29 |   |    |
 | 2020/10/30 |   |    |
