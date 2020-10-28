@@ -30,7 +30,10 @@
 5. 1) 버그 발생 시 hotfix 브랜치를 따서 버그 수정 or 상황에 따라 다음 스프린트 계획으로 넘긴다.
    2) 버그 없을 시 master 브랜치로 merge
 
-- dev 를 pull 해서 최신 상태로 만든다 -> feature 로 체크아웃 -> git rebase dev 해서 feature 최신상태로 만든다 -> git push feature 해서 원본 저장소의 feature 를 업데이트한다 -> feature 브랜치를 dev에 PR 한다.
+- **작업 전 PR 로 인해 dev 브랜치에 변경 이력이 있는 경우 로컬의 dev 브랜치를 최신 상태로 만들어줘야 한다.**
+  - 1. dev 로 checkout 후 pull(fetch+merge) 해서 최신 상태로 만든다.
+  - 2. feature 로 체크아웃 및 작업한다.
+  - 3. feature 브랜치를 dev에 PR 한다.
 
 
 ### 3. 배포주기
