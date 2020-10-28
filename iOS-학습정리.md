@@ -28,3 +28,5 @@
     UserDefaults vs keychain
 
     위 글에 따르면 token key 는 임시값이기 때문에 UserDefaults 에 넣어도 될 것 같기도 함.
+
+## 2020/10/28
