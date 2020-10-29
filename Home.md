@@ -1,4 +1,4 @@
-## 이슈 관리 서비스 (icon)
+## 이슈 관리 서비스 🗓
 
 ## Plans
 - [기능명세서](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C)
