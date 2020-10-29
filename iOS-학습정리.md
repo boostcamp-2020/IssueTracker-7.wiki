@@ -1,3 +1,7 @@
+## iOS 학습정리
+
+그 날 구현하면서 배운 것들을 다시 공부할 수 있도록 자유롭게 정리하는 곳
+
 ## 2020/10/27 
 
 - **카카오의 OAuth 구현 방법**
@@ -36,3 +40,23 @@ Escaping closure captures non-escaping parameter 'completionHandler' 라면서 �
   1. [링크](https://unnnyong.me/2020/05/11/swift-property-wrapper-%EA%B7%B8%EB%A6%AC%EA%B3%A0-userdefaults%EC%97%90%EC%84%9C%EC%9D%98-%ED%99%9C%EC%9A%A9/)
   2. Property wrapper 를 활용하면 여러 class 혹은 struct 에서 반복적으로 해줘야하는 랩핑을 통일할 수가 있다.
 
+
+## 2020/10/29
+
+- **데이터 필터링 client side vs server side**
+    - [https://stackoverflow.com/questions/8368002/search-filter-should-i-do-it-client-side-or-server-side](https://stackoverflow.com/questions/8368002/search-filter-should-i-do-it-client-side-or-server-side)
+    - **client side:**  모든 issue 데이터를 한꺼번에 보내줘야 client 에서 filtering 가능하다. 네트워크로 request 를 자주 하지 않게 되기 때문에 데이터가 절약된다는 장점이 있겠지만, 아무래도 모든 연산을 client 에서 하다보니 배터리 측면, 속도 측면에서 불리할 것으로 예상된다.
+    - **Server side:** server side 에서 하게 되면 모든 데이터를 한꺼번에 줄 수도 있지만 page형식으로 줄 수도 있게 된다. 또한 Server Query 가 기본적으로 client 에서 처리하는 것보다 빠르기 때문에 데이터의 양이 많아질 수록 속도 측면에서 더 유리하다.
+    - 그리고 server 에서 filtering 하는 로직을 담당하므로 web, ios 등 클라이언트 단의 코드가 줄어들어 전체 서비스가 가지게 되는 로직의 총량이 줄어들지 않을까 생각이 들기도 한다.
+
+- **Static Cell 을 가지는 TableView 는 UITableViewController 를 상속한 객체에서만 동작 가능**
+  - 따라서 아래와 같이 UITableViewController 를 상속한 객체를 Container View 에 담아서(embed) 보여주는 구조를 이용하는 것이 좋다
+  - 코드로 하는 방법: [https://velog.io/@cskim/Static-Tableview를-ViewController에-추가하기](https://velog.io/@cskim/Static-Tableview%EB%A5%BC-ViewController%EC%97%90-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
+  - 스토리보드로 하는 방법: [https://fluffy.es/static-table-view/](https://fluffy.es/static-table-view/)
+
+![https://user-images.githubusercontent.com/20080283/97524927-095b8800-19e9-11eb-90af-cd59856fccaf.png](https://user-images.githubusercontent.com/20080283/97524927-095b8800-19e9-11eb-90af-cd59856fccaf.png)
+
+- **Merge conflicts  해결 방법**
+  - 1. **project.pbxproj:** [https://isjang98.github.io/blog/Merge-conflicts-project-pbxproj](https://isjang98.github.io/blog/Merge-conflicts-project-pbxproj)
+  - 2. **스토리보드**: 담당한 스토리보드 별로 .storyboard 를 별도로 만들어 모듈화하고 다른 .storyboard 를 변경하지 않는다.
+    - 스토리보드끼리 연결하는 방법: [https://medium.com/@michael.gage.miles_73945/how-to-segue-to-a-different-storyboard-swift-ios-d9744eb6d808](https://medium.com/@michael.gage.miles_73945/how-to-segue-to-a-different-storyboard-swift-ios-d9744eb6d808)
