@@ -74,4 +74,16 @@ GitHubSignInManager 에서 GithubAPI 구체타입을 넣어주지만, Router 는
 만약 Github 말고 다른 API 를 넣어야 할 필요가 있는 경우, enum xxxAPI: EndPointable 을 만들고,
 class xxxManger 및 Router<xxxAPI> 를 만들어 주면 된다.
 
+#### - 🤔 그래서 이렇게 하면 뭐가 좋은건지 ?? 
+
+결과적으로 위 사진과 같이 각 객체는 **단일 책임(SRP)** 만 가지게 된다. 
+
+- 1. GithubSignInManger: Github API 에서 요구하는 절차를 명세(code→token→userinfo)
+- 2. GithubAPI: Github API 에서 요구하는 API 조건 명세(method, query, header, body)
+- 3. Router: EndPoint 와 직접 상호작용하는 역할을 수행한다.
+    - 1. Endpoint 를 open 할 수 있다.
+    - 2. EndPoint 를 request 한 후 받은 데이터를 Decoding 하여 반환하는 역할을 수행한다.
+
+// 기존 GithubSignInManger 는 자기가 절차도 명세하고 API 조건도 명세하고 데이터를 Decoding 하는 역할까지 맡았음
+
 참고한 자료: [링크](https://medium.com/flawless-app-stories/writing-network-layer-in-swift-protocol-oriented-approach-4fa40ef1f908)
