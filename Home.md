@@ -1,5 +1,14 @@
 ## 이슈 관리 서비스 🗓
 
+### Member 👨‍👩‍👦‍👦
+
+#### 🖥 FE/BE
+- **J023 김남진** [@domino8788](https://github.com/domino8788) 
+- **J110 안소희** [@ahnsoheee](https://github.com/ahnsoheee)
+#### 📱iOS
+- **S029 심영민** [@tksrl0379](https://github.com/tksrl0379)
+- **S046 장임호** [@seoulboy](https://github.com/seoulboy)
+
 ## Plans
 - [기능명세서](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [제품백로그](https://docs.google.com/spreadsheets/d/1mTmKziaLahZUGJlxEswWR5Zc7ixEie7PU8vgeAZcmvk/edit#gid=2044624406)
