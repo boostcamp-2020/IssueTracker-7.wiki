@@ -10,14 +10,14 @@
 - **애플 로그인**
     1. 절차는 간단하게 아래 방법을 따라하면 되며, 다만 얻은 Fullname, Email 정보는 최초 로그인 시에만 얻을 수 있음. 이후에는 nil 값으로 받음
     2. 방법: [링크](https://jinnify.tistory.com/72)
-    3. 문서: [https://developer.apple.com/documentation/sign_in_with_apple/sign_in_with_apple_rest_api/authenticating_users_with_sign_in_with_apple](https://developer.apple.com/documentation/sign_in_with_apple/sign_in_with_apple_rest_api/authenticating_users_with_sign_in_with_apple)
+    3. 문서: [링크](https://developer.apple.com/documentation/sign_in_with_apple/sign_in_with_apple_rest_api/authenticating_users_with_sign_in_with_apple)
 
 
 - **깃허브 로그인**
     1. 절차: code 얻고 → 그 code 로 accessToken 요청 → user 정보 요청(받은 data에 아이디, 이메일 등 정보 있음)
     2. 방법
-      - 1. 블로그: [https://eunjin3786.tistory.com/211](https://eunjin3786.tistory.com/211)
-      - 2. 공식문서: [https://developer.github.com/apps/building-oauth-apps/authorizing-oauth-apps/](https://developer.github.com/apps/building-oauth-apps/authorizing-oauth-apps/)
+      - 1. 블로그: [링크](https://eunjin3786.tistory.com/211)
+      - 2. 공식문서: [링크](https://developer.github.com/apps/building-oauth-apps/authorizing-oauth-apps/)
 
 - **info.plist 옮기기**
   - [링크](https://gwangyonglee.tistory.com/39)
@@ -44,7 +44,7 @@ Escaping closure captures non-escaping parameter 'completionHandler' 라면서 �
 ## 2020/10/29
 
 - **데이터 필터링 client side vs server side**
-    - [https://stackoverflow.com/questions/8368002/search-filter-should-i-do-it-client-side-or-server-side](https://stackoverflow.com/questions/8368002/search-filter-should-i-do-it-client-side-or-server-side)
+    - [링크](https://stackoverflow.com/questions/8368002/search-filter-should-i-do-it-client-side-or-server-side)
     - **client side:**  모든 issue 데이터를 한꺼번에 보내줘야 client 에서 filtering 가능하다. 네트워크로 request 를 자주 하지 않게 되기 때문에 데이터가 절약된다는 장점이 있겠지만, 아무래도 모든 연산을 client 에서 하다보니 배터리 측면, 속도 측면에서 불리할 것으로 예상된다.
     - **Server side:** server side 에서 하게 되면 모든 데이터를 한꺼번에 줄 수도 있지만 page형식으로 줄 수도 있게 된다. 또한 Server Query 가 기본적으로 client 에서 처리하는 것보다 빠르기 때문에 데이터의 양이 많아질 수록 속도 측면에서 더 유리하다.
     - 그리고 server 에서 filtering 하는 로직을 담당하므로 web, ios 등 클라이언트 단의 코드가 줄어들어 전체 서비스가 가지게 되는 로직의 총량이 줄어들지 않을까 생각이 들기도 한다.
@@ -57,9 +57,9 @@ Escaping closure captures non-escaping parameter 'completionHandler' 라면서 �
 ![https://user-images.githubusercontent.com/20080283/97524927-095b8800-19e9-11eb-90af-cd59856fccaf.png](https://user-images.githubusercontent.com/20080283/97524927-095b8800-19e9-11eb-90af-cd59856fccaf.png)
 
 - **Merge conflicts  해결 방법**
-  - 1. **project.pbxproj:** [https://isjang98.github.io/blog/Merge-conflicts-project-pbxproj](https://isjang98.github.io/blog/Merge-conflicts-project-pbxproj)
+  - 1. **project.pbxproj:** [링크](https://isjang98.github.io/blog/Merge-conflicts-project-pbxproj)
   - 2. **스토리보드**: 담당한 스토리보드 별로 .storyboard 를 별도로 만들어 모듈화하고 다른 .storyboard 를 변경하지 않는다.
-    - 스토리보드끼리 연결하는 방법: [https://medium.com/@michael.gage.miles_73945/how-to-segue-to-a-different-storyboard-swift-ios-d9744eb6d808](https://medium.com/@michael.gage.miles_73945/how-to-segue-to-a-different-storyboard-swift-ios-d9744eb6d808)
+    - 스토리보드끼리 연결하는 방법: [링크](https://medium.com/@michael.gage.miles_73945/how-to-segue-to-a-different-storyboard-swift-ios-d9744eb6d808)
 
 ## 2020/10/30
 - **네트워크 레이어 구조**
