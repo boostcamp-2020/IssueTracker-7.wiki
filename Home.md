@@ -2,7 +2,7 @@
 
 ### Member 👨‍👩‍👦‍👦
 
-#### 🖥 FE/BE
+#### 🖥 FE & BE
 - **J023 김남진** [@domino8788](https://github.com/domino8788) 
 - **J110 안소희** [@ahnsoheee](https://github.com/ahnsoheee)
 #### 📱iOS
