@@ -30,7 +30,7 @@
 
 | week   |      회의      |  회고 |
 |----------|:-------------:|------:|
-| 1주차 | [sprint1](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)  |    | <- 내일 아침에 스프린트 회의??
+| 1주차 | [sprint1](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D#%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%A1%9C%EA%B7%B8-1%EC%B0%A8-%EF%B8%8F%EF%B8%8F)  |    | <- 내일 아침에 스프린트 회의??
 | 2주차 |   |    |
 | 3주차 |   |    |
 
