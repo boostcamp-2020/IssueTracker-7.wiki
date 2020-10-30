@@ -63,12 +63,15 @@ Escaping closure captures non-escaping parameter 'completionHandler' 라면서 �
 
 ## 2020/10/30
 - **네트워크 레이어 구조**
+<img src="https://user-images.githubusercontent.com/20080283/97731587-a9fc9580-1b18-11eb-847b-16e8e97f9c28.png" width="55%">
 
-![image](https://user-images.githubusercontent.com/20080283/97598007-cd0c4400-1a49-11eb-9f64-86e6916db47d.png)
+GitHubSignInManager 에서 GithubAPI 구체타입을 넣어주지만, Router 는 추상화된 타입인EndPointable 으로 받게 된다. 
 
-GitHubSignInManager 에서 GithubAPI 구체타입을 넣어주지만, HTTPManager 는 추상화된 타입인EndPointType 으로 받게 된다. 
+</br>
 
-만약 Github 말고 다른 API 를 넣어야 할 필요가 있는 경우, enum xxxAPI: EndPointType 을 만들고,
-class xxxSignInManger 및 HTTPManager<xxxAPI> 를 만들어 주면 된다.
+<img src="https://user-images.githubusercontent.com/20080283/97731802-efb95e00-1b18-11eb-939d-24aa9d713751.png" width="55%">
+
+만약 Github 말고 다른 API 를 넣어야 할 필요가 있는 경우, enum xxxAPI: EndPointable 을 만들고,
+class xxxManger 및 Router<xxxAPI> 를 만들어 주면 된다.
 
 참고한 자료: [링크](https://medium.com/flawless-app-stories/writing-network-layer-in-swift-protocol-oriented-approach-4fa40ef1f908)
