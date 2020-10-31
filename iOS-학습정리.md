@@ -74,12 +74,13 @@ Result 예시: [링크](https://eunjin3786.tistory.com/47)
 
 3. 결과적으로 위 사진과 같이 각 객체는 **단일 책임(SRP)** 만 가지게 된다. 
 
+~~~
 - GithubOAuthManger: Github API 에서 요구하는 절차를 명세(code→access token)
 - GithubAPI: Github API 에서 요구하는 API 조건 명세(method, query, header, body)
 - Router: EndPoint 와 직접 상호작용하는 역할을 수행한다.
     1. Endpoint 를 open 할 수 있다.
     2. EndPoint 를 request 한 후 받은 데이터를 Decoding 하여 반환하는 역할을 수행한다.
-
 // 기존 GithubOAuthManager 는 자기가 절차도 명세하고 API 조건도 명세하고 데이터를 Decoding 하는 역할까지 맡았음
+~~~
 
 참고한 자료: [링크](https://medium.com/flawless-app-stories/writing-network-layer-in-swift-protocol-oriented-approach-4fa40ef1f908)
