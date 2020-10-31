@@ -1,4 +1,4 @@
-### auth
+### Auth
 |메소드|경로|설명|링크|
 |-|-|-|-|
 |POST	|api/signup|회원가입|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Auth-API#%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
