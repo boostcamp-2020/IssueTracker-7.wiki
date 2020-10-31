@@ -87,10 +87,10 @@ Result 예시: [링크](https://eunjin3786.tistory.com/47)
 ![image](https://user-images.githubusercontent.com/20080283/97774670-32bd1500-1b9d-11eb-9dff-ec43e44936a7.png)
 
 - BackEndOAuthManager & BackEndAPIManager 나눈 이유
-- BackEndOAuthManager 는 로그인 할 때를 제외하면 더 이상 사용하지 않는 반면,
-- BackEndAPIManager 는 로그인 이후 계속 사용하게 되서 분리
-- 실제로 카카오 SDK 도 AuthApi / UserApi 로 객체를 분리하여 사용
-- [https://developers.kakao.com/docs/latest/ko/kakaologin/ios](https://developers.kakao.com/docs/latest/ko/kakaologin/ios)
+  - 1. BackEndOAuthManager 는 로그인 할 때를 제외하면 더 이상 사용하지 않는 반면,
+  - 2. BackEndAPIManager 는 로그인 이후 계속 사용하게 되서 분리
+  - 3. 실제로 카카오 SDK 도 AuthApi / UserApi 로 객체를 분리하여 사용
+- [링크](https://developers.kakao.com/docs/latest/ko/kakaologin/ios)
 ![image](https://user-images.githubusercontent.com/20080283/97774683-51bba700-1b9d-11eb-8c09-fee42ae7c4c6.png)
 ![image](https://user-images.githubusercontent.com/20080283/97774694-5c763c00-1b9d-11eb-8815-7c1fcb21d2c2.png)
 
