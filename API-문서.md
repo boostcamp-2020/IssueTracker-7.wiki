@@ -64,6 +64,6 @@
 ### Milestone - Issue의 Milestone에 대한 CRUD
 |메소드|경로|설명|링크|
 |-|-|-|-|
-|GET	|api/issue/:issue_id/milestone|milestone 불러오기|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Milestone-API#issue%EC%9D%98-milestone-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
-|POST	|api/issue/:issue_id/milestone|milestone 추가|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Milestone-API#issue%EC%97%90-milestone-%EC%B6%94%EA%B0%80)
-|DELETE	|api/issue/:issue_id/milestone/:milestone_id|milestone 삭제|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Milestone-API#issue%EC%97%90-milestone-%EC%82%AD%EC%A0%9C)
+|GET	|api/issue/:issue_id/milestone|Issue의 milestone 불러오기|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Milestone-API#issue%EC%9D%98-milestone-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
+|POST	|api/issue/:issue_id/milestone|Issue에 milestone 추가|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Milestone-API#issue%EC%97%90-milestone-%EC%B6%94%EA%B0%80)
+|DELETE	|api/issue/:issue_id/milestone/:milestone_id|Issue의 milestone 삭제|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Milestone-API#issue%EC%97%90-milestone-%EC%82%AD%EC%A0%9C)
