@@ -1,6 +1,21 @@
-## iOS 학습정리
+# 📚 iOS 학습정리
 
 그 날 구현하면서 배운 것 혹은 진행 과정들을 다시 공부할 수 있도록 자유롭게 정리하는 곳
+
+## 💡 공통
+### 코딩 컨벤션
+기본적으로 아래 참고링크를 준수하되, 추가적으로 논의할 것이 있는 경우 별도 기재
+
+참고링크: [링크](https://github.com/uxight/swift-style-guide#correctness)
+
+- 1. **final:** final 이 붙지 않은 경우 메서드 테이블에서 찾아보고 호출하기 때문에 오버헤드 발생하는 반면, final 이 붙은 클래스의 메서드는 스태틱 디스패치가 되어 바로 호출
+  - 한글: [링크](https://mildwhale.github.io/2020-01-31-increasing-performance-by-reducing-dynamic-dispatch/)
+  - 스택오버플로: [링크](https://stackoverflow.com/questions/46049783/what-is-the-difference-between-final-class-and-class/46050573)
+
+- return 하는 메소드를 명명할 때 get 이 필요한 경우 getData() 대신 **data() 로 명사형** 을 쓰기
+- 프로퍼티 선언 시, **let dic: [String: String] = [:]**  로 쓰기
+
+
 
 ## 2020/10/27 
 
