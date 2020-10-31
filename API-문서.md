@@ -29,7 +29,7 @@
 |메소드|경로|설명|링크|
 |-|-|-|-|
 |GET	|api/assignee|전체 Assignee 불러오기|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Assingnee-API#%EC%A0%84%EC%B2%B4-assignee-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
-|GET	|api/issue/:issue_id/assignee|Issue의 Assignee 불러오기|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Assingnee-API#%EC%A0%84%EC%B2%B4-assignee-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
+|GET	|api/issue/:issue_id/assignee|Issue의 Assignee 불러오기|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Assingnee-API#issue%EC%9D%98-assignee-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
 |GET	|api/issue/:issue_id/assignee/:assignee_id|단일 Assignee 불러오기|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Assingnee-API#%EB%8B%A8%EC%9D%BC-assignee-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
 |POST	|api/issue/:issue_id/assignee|Issue에 Assignee 추가|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Assingnee-API#issue%EC%97%90-assignee-%EC%B6%94%EA%B0%80)
 |DELETE	|api/issue/:issue_id/assignee/:assinee_id|이슈에 Assignee 삭제|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Assingnee-API#issue%EC%97%90-assignee-%EC%82%AD%EC%A0%9C)
