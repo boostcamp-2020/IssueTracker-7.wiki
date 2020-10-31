@@ -153,7 +153,7 @@ status: 200
 
 <hr>
 
-## Issue의 label 추가
+## Issue에 label 추가
 | 메소드 | 경로 | 설명 |
 | -------- | -------- | -------- |
 |post     | api/issue/:issue_id|Issue의 label 추가    |
