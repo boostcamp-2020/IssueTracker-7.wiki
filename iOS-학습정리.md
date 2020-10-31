@@ -62,28 +62,24 @@ Escaping closure captures non-escaping parameter 'completionHandler' 라면서 �
     - 스토리보드끼리 연결하는 방법: [링크](https://medium.com/@michael.gage.miles_73945/how-to-segue-to-a-different-storyboard-swift-ios-d9744eb6d808)
 
 ## 2020/10/30
-- **네트워크 레이어 구조**
-<img src="https://user-images.githubusercontent.com/20080283/97731587-a9fc9580-1b18-11eb-847b-16e8e97f9c28.png" width="55%">
+- **네트워크 레이어 만들기**
 
-GitHubSignInManager 에서 GithubAPI 구체타입을 넣어주지만, Router 는 추상화된 타입인EndPointable 으로 받게 된다. 
+1. 함수에 제네릭을 사용하여 decode 를 GithubOAuthManager 가 아닌 네트워크 레이어 안에서 해줄 수 있게 됐다. 
 
-</br>
+2. Result 를 써서 별도로 Result 타입을 만들 필요도 없고, 성공/실패 여부를 명시적으로 구별(.success, .failure) 하고 enum 에 인자로 담아서 응답처리(200/300/400/500 코드) 를 편하게 구현할 수 있다.
 
-<img src="https://user-images.githubusercontent.com/20080283/97731802-efb95e00-1b18-11eb-939d-24aa9d713751.png" width="55%">
+Result 예시: [링크](https://eunjin3786.tistory.com/47) 
 
-만약 Github 말고 다른 API 를 넣어야 할 필요가 있는 경우, enum xxxAPI: EndPointable 을 만들고,
-class xxxManger 및 Router<xxxAPI> 를 만들어 주면 된다.
+<img src="https://i.imgur.com/ygEzhGN.png" width="55%">
 
-#### - 🤔 그래서 이렇게 하면 뭐가 좋은건지 ?? 
+3. 결과적으로 위 사진과 같이 각 객체는 **단일 책임(SRP)** 만 가지게 된다. 
 
-결과적으로 위 사진과 같이 각 객체는 **단일 책임(SRP)** 만 가지게 된다. 
+- GithubOAuthManger: Github API 에서 요구하는 절차를 명세(code→access token)
+- GithubAPI: Github API 에서 요구하는 API 조건 명세(method, query, header, body)
+- Router: EndPoint 와 직접 상호작용하는 역할을 수행한다.
+    1. Endpoint 를 open 할 수 있다.
+    2. EndPoint 를 request 한 후 받은 데이터를 Decoding 하여 반환하는 역할을 수행한다.
 
-- 1. GithubSignInManger: Github API 에서 요구하는 절차를 명세(code→token→userinfo)
-- 2. GithubAPI: Github API 에서 요구하는 API 조건 명세(method, query, header, body)
-- 3. Router: EndPoint 와 직접 상호작용하는 역할을 수행한다.
-    - 1. Endpoint 를 open 할 수 있다.
-    - 2. EndPoint 를 request 한 후 받은 데이터를 Decoding 하여 반환하는 역할을 수행한다.
-
-// 기존 GithubSignInManger 는 자기가 절차도 명세하고 API 조건도 명세하고 데이터를 Decoding 하는 역할까지 맡았음
+// 기존 GithubOAuthManager 는 자기가 절차도 명세하고 API 조건도 명세하고 데이터를 Decoding 하는 역할까지 맡았음
 
 참고한 자료: [링크](https://medium.com/flawless-app-stories/writing-network-layer-in-swift-protocol-oriented-approach-4fa40ef1f908)
