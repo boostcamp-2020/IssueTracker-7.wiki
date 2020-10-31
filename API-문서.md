@@ -66,5 +66,4 @@
 |GET	|api/issue/:issue_id/milestone|milestone 불러오기|[링크]()
 |GET	|api/issue/:issue_id/milestone/:milestone_id|milestone 불러오기|[링크]()
 |POST	|api/issue/:issue_id/milestone|milestone 추가|[링크]()
-|PUT	|api/issue/:issue_id/milestone/:milestone_id|milestone 수정|[링크]()
 |DELETE	|api/issue/:issue_id/milestone/:milestone_id|milestone 삭제|[링크]()
