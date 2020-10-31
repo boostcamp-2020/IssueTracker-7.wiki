@@ -83,4 +83,16 @@ Result 예시: [링크](https://eunjin3786.tistory.com/47)
 // 기존 GithubOAuthManager 는 자기가 절차도 명세하고 API 조건도 명세하고 데이터를 Decoding 하는 역할까지 맡았음
 ~~~
 
+4. 전체 구조
+![image](https://user-images.githubusercontent.com/20080283/97774670-32bd1500-1b9d-11eb-9dff-ec43e44936a7.png)
+
+- BackEndOAuthManager & BackEndAPIManager 나눈 이유
+- BackEndOAuthManager 는 로그인 할 때를 제외하면 더 이상 사용하지 않는 반면,
+- BackEndAPIManager 는 로그인 이후 계속 사용하게 되서 분리
+- 실제로 카카오 SDK 도 AuthApi / UserApi 로 객체를 분리하여 사용
+- [https://developers.kakao.com/docs/latest/ko/kakaologin/ios](https://developers.kakao.com/docs/latest/ko/kakaologin/ios)
+![image](https://user-images.githubusercontent.com/20080283/97774683-51bba700-1b9d-11eb-8c09-fee42ae7c4c6.png)
+![image](https://user-images.githubusercontent.com/20080283/97774694-5c763c00-1b9d-11eb-8815-7c1fcb21d2c2.png)
+
+
 참고한 자료: [링크](https://medium.com/flawless-app-stories/writing-network-layer-in-swift-protocol-oriented-approach-4fa40ef1f908)
