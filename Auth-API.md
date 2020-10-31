@@ -100,7 +100,7 @@ status: 302
 ## 토큰
 | 메소드 | 경로 | 설명 |
 | -------- | -------- | -------- |
-| get     | api/auth/token     |토큰 요청|
+| get     | api/auth/token     |토큰 발급|
 
 ### Request
 ```
