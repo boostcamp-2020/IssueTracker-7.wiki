@@ -76,6 +76,7 @@ Escaping closure captures non-escaping parameter 'completionHandler' 라면서 �
   - 2. **스토리보드**: 담당한 스토리보드 별로 .storyboard 를 별도로 만들어 모듈화하고 다른 .storyboard 를 변경하지 않는다.
     - 스토리보드끼리 연결하는 방법: [링크](https://medium.com/@michael.gage.miles_73945/how-to-segue-to-a-different-storyboard-swift-ios-d9744eb6d808)
 
+#### 모듈화한 스토리보드 파일(.storyboard) 연결하는 방법 (링크 참고해서 재정리)
 1. 스토리보드 파일(.storyboard) Segue 로 연결
   -1. storyboard reference 를 만든 다음, 원하는 버튼(Filter) 누르고 storyboard reference 로 control + 드래그
 <img src="https://i.imgur.com/QEQqkdR.png" width="55%">
