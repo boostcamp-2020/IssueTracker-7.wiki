@@ -139,7 +139,7 @@ Result 예시: [링크](https://eunjin3786.tistory.com/47)
 내가 기존에 원하는 대로 cell이 화면에 딱 들어가도록 하려면 다음 update cycle까지 기다려야한다. 왜냐하면 collectionView는 다음 updateCycle이 되서야 뷰가 변경되었다는 것을 감지하고 layoutSubviews이 호출될 때 레이아웃을 업데이트 해줄 것이기 때문이다. 그러나 다음 updateCycle 까지 기다리지 않고 바로 레이아웃을 업데이트 해주고 싶으면 layoutIfNeeded 를 호출하여 layoutSubViews를 즉시 호출하는 방법이 있다. 이렇게 하면 현 updateCycle에서 레이아웃 업데이트가 반영되는 것이다. 
 
 <img src="https://user-images.githubusercontent.com/46217844/97843717-223ba480-1d2d-11eb-8ac7-81423acfd26f.png" width="300" display="inline" />
-<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbffwOJ%2FbtquCjjRYCt%2FtxJhV4xGsln5dP4YRxVQ70%2Fimg.png" width="700" display="inline" />
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbffwOJ%2FbtquCjjRYCt%2FtxJhV4xGsln5dP4YRxVQ70%2Fimg.png" width="650" display="inline" />
 
 setNeedsLayout()
 
