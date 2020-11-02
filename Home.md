@@ -30,8 +30,8 @@
 
 | week   |      회의      |  회고 |
 |----------|:-------------:|:------:|
-| 1주차 | 🏃🏻‍♂️ [sprint](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D#%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%A1%9C%EA%B7%B8-1%EC%B0%A8-%EF%B8%8F%EF%B8%8F)  | ⌛️ [retrospection](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0-%EB%A1%9C%EA%B7%B8#5%EC%9D%BC-20201026%EC%9B%94--20201030%EA%B8%88)  | <- 내일 아침에 스프린트 회의??
-| 2주차 |   |    |
+| 1주차 | 🏃🏻‍♂️ [sprint](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D#%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%A1%9C%EA%B7%B8-1%EC%B0%A8-%EF%B8%8F%EF%B8%8F)  | ⌛️ [retrospection](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0-%EB%A1%9C%EA%B7%B8#5%EC%9D%BC-20201026%EC%9B%94--20201030%EA%B8%88)  | 
+| 2주차 | 🏃🏻‍♂️ [sprint](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D#%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98-%EB%A1%9C%EA%B7%B8-2%EC%B0%A8-%EF%B8%8F%EF%B8%8F)  |    |
 | 3주차 |   |    |
 
 - 회의: Day1
