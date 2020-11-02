@@ -2,10 +2,10 @@
 
 ### Member 👨‍👩‍👦‍👦
 
-#### 🖥 FE & BE
+#### FE & BE 🖥
 - **J023 김남진** [@domino8788](https://github.com/domino8788) 
 - **J110 안소희** [@ahnsoheee](https://github.com/ahnsoheee)
-#### 📱iOS
+#### iOS 📱
 - **S029 심영민** [@tksrl0379](https://github.com/tksrl0379)
 - **S046 장임호** [@seoulboy](https://github.com/seoulboy)
 
