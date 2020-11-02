@@ -130,7 +130,7 @@ Result 예시: [링크](https://eunjin3786.tistory.com/47)
 ---
 ## 2020/11/02
 
-### setNeedsLayout(), layoutIfNeeded(), layoutSubviews() 와의 인사
+### setNeedsLayout(), layoutIfNeeded(), layoutSubviews() 와의 인사 (궁금증이 완전히 해소되지 않아 추후에 야크셰이빙 필요)
 
 컬렉션 뷰를 사용하고 있는데, 분명 UICollectionViewFlowLayout 객체에서 itemSize를 collectionView.bounds.size.width 로 설정해주어도 iPhone 8에서는 cell이 잘리는 현상이 생겼다.
 
@@ -148,7 +148,7 @@ setNeedsLayout()
 
 layoutIfNeeded()
 
-- 위와는 반대로 동기적 작업이고 레이아웃 변화를 다음 update cycle을 기다리지 않고 뷰에 즉시 반영하도록 한다. 이 메서드가 실행이 완료된 시점에는 모든 레이아웃에 변경사항이 반영된다
+- 위와는 반대로 동기적 작업이고 레이아웃 변화를 다음 update cycle을 기다리지 않고 뷰에 즉시 반영하도록 한다. 이 메서드가 실행이 완료된 시점에는 모든 레이아웃에 변경사항이 반영된다. 
 
 참고 문서: 
 1. https://abhimuralidharan.medium.com/ios-swift-setneedslayout-vs-layoutifneeded-vs-layoutsubviews-5a2b486da31c
