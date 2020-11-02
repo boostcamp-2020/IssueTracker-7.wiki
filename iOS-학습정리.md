@@ -126,3 +126,33 @@ Result 예시: [링크](https://eunjin3786.tistory.com/47)
 
 
 참고한 자료: [링크](https://medium.com/flawless-app-stories/writing-network-layer-in-swift-protocol-oriented-approach-4fa40ef1f908)
+
+---
+## 2020/11/02
+
+### setNeedsLayout(), layoutIfNeeded(), layoutSubviews() 와의 인사
+
+컬렉션 뷰를 사용하고 있는데, 분명 UICollectionViewFlowLayout 객체에서 itemSize를 collectionView.bounds.size.width 로 설정해주어도 iPhone 8에서는 cell이 잘리는 현상이 생겼다.
+
+알고보니 collectionView 레이아웃이 viewDidLoad에서 설정이 되고, 그 다음에 autolayout 부분이 설정되기 때문에, viewDidLoad에서 이미 collectionView의 사이즈로 고정이 된것이다. ViewDidLoad에서 collectionView의 사이즈는 스토리보드의 사이즈를 따라가고, 스토리보드에는 view as iPhone 11 값으로 설정되어있기 때문에 cell의 width도 자연스럽게 크게 고정되는 것이다.
+
+내가 기존에 원하는 대로 cell이 화면에 딱 들어가도록 하려면 다음 update cycle까지 기다려야한다. 왜냐하면 collectionView는 다음 updateCycle이 되서야 뷰가 변경되었다는 것을 감지하고 layoutSubviews이 호출될 때 레이아웃을 업데이트 해줄 것이기 때문이다. 그러나 다음 updateCycle 까지 기다리지 않고 바로 레이아웃을 업데이트 해주고 싶으면 layoutIfNeeded 를 호출하여 layoutSubViews를 즉시 호출하는 방법이 있다. 이렇게 하면 현 updateCycle에서 레이아웃 업데이트가 반영되는 것이다. 
+
+<img src="https://user-images.githubusercontent.com/46217844/97843717-223ba480-1d2d-11eb-8ac7-81423acfd26f.png" width="300" display="inline" />
+<img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbffwOJ%2FbtquCjjRYCt%2FtxJhV4xGsln5dP4YRxVQ70%2Fimg.png" width="700" display="inline" />
+
+setNeedsLayout()
+
+- 다음 update cycle에 subview를 그려주도록 명시하는 메서드. 비동기 작업이기 때문에 바로 return한다. 다음 update cycle에 반영이 되기 때문에 언제가 될지 모른다.
+- 애플 문서에서는 해당 메서드를 메인 스레드에서 호출하도록 하라고 한다. 그리고 즉시 반영되지 않는다고 한다. 뷰 및 레이아웃을 새로 그려주는 작업을 모두 한번에 하도록 하기 위해 사용한다고 한다. 이 방법이 퍼포먼스적으로 더 좋다고 한다.
+
+layoutIfNeeded()
+
+- 위와는 반대로 동기적 작업이고 레이아웃 변화를 다음 update cycle을 기다리지 않고 뷰에 즉시 반영하도록 한다. 이 메서드가 실행이 완료된 시점에는 모든 레이아웃에 변경사항이 반영된다
+
+참고 문서: 
+1. https://abhimuralidharan.medium.com/ios-swift-setneedslayout-vs-layoutifneeded-vs-layoutsubviews-5a2b486da31c
+2. https://baked-corn.tistory.com/105
+3. https://ontheswift.tistory.com/20
+4. https://medium.com/@varunrathi28/ios-setneedslayout-vs-layoutifneeded-ceb1c8335abe
+---
