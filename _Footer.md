@@ -1,4 +1,3 @@
-## Members
-|🧑🏻‍💻 장임호|👩🏻‍💻 안소희|🧑🏻‍💻 심영민|🧑🏻‍💻 김남진|
+|🧑🏻‍💻 장임호 <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1582581609/noticon/cczbpahp5od6voerbvwr.svg" width="14px;"/>|👩🏻‍💻 안소희 <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1567008394/noticon/ohybolu4ensol1gzqas1.png" width="14px;">|🧑🏻‍💻 심영민 <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1582581609/noticon/cczbpahp5od6voerbvwr.svg" width="14px;"/>|🧑🏻‍💻 김남진 <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1567008394/noticon/ohybolu4ensol1gzqas1.png" width="14px;">|
 |-|-|-|-|
 |[@seoulboy](https://github.com/seoulboy)|[@ahnsoheee](https://github.com/ahnsoheee)|[@tksrl0379](https://github.com/tksrl0379)|[@domino8788](https://github.com/domino8788)| 
