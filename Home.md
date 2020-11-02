@@ -45,8 +45,12 @@
 | 2020/10/27 | 🔥[ log](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#20201027)  | 🌯 [wrap-up](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-Wrap-up#2020%EB%85%84-10%EC%9B%94-27%EC%9D%BC%EC%9D%84-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EC%A7%93%EA%B3%A0)   |
 | 2020/10/28 | 🔥[ log](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#20201028)  | 🌯 [wrap-up](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-Wrap-up#2020%EB%85%84-10%EC%9B%94-28%EC%9D%BC%EC%9D%84-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EC%A7%93%EA%B3%A0)  |
 | 2020/10/29 | 🔥[ log](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#20201029)  | 🌯 [wrap-up](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-Wrap-up#2020%EB%85%84-10%EC%9B%94-29%EC%9D%BC%EC%9D%84-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EC%A7%93%EA%B3%A0)   |
-| 2020/10/30 |  🔥[ log](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#20201030) | 🌯 [wrap-up](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0-%EB%A1%9C%EA%B7%B8#5%EC%9D%BC-20201026%EC%9B%94--20201030%EA%B8%88)   |
-| 2020/10/31 |   |    |
+| 2020/10/30 | 🔥[ log](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#20201030) | 🌯 [wrap-up](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0-%EB%A1%9C%EA%B7%B8#5%EC%9D%BC-20201026%EC%9B%94--20201030%EA%B8%88)   |
+| 2020/11/02 | 🔥[ log](https://github.com/boostcamp-2020/IssueTracker-7/issues/85)  | 🌯 [wrap-up]()   |
+| 2020/11/03 | 🔥[ log]()  | 🌯 [wrap-up]()   |
+| 2020/11/04 | 🔥[ log]()  | 🌯 [wrap-up]()   |
+| 2020/11/05 | 🔥[ log]()  | 🌯 [wrap-up]()   |
+| 2020/11/06 | 🔥[ log]()  | 🌯 [wrap-up]()   |
 
 - scrum: 매일 아침 (어제 한 일/오늘 할 일)
 - wrap-up: 매일 퇴근 전 (오늘 하루 회고)
