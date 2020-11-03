@@ -14,7 +14,7 @@
 status: 200
 ```
 {
-    milestones: [
+    [
         {
             id: 1,
             title: '1주차',
