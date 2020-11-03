@@ -10,7 +10,7 @@
 ### User
 |메소드|경로|설명|링크|
 |-|-|-|-|
-|GET	|api/user|전체 User 불러오기|[링크추가]()
+|GET	|api/user|전체 User 불러오기|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/User-API#%EC%A0%84%EC%B2%B4-user-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
 
 ### Issue
 |메소드|경로|설명|링크|
@@ -33,7 +33,7 @@
 ### Assignee
 |메소드|경로|설명|링크|
 |-|-|-|-|
-|GET	|api/user|전체 User 불러오기|[링크추가]()
+|GET	|api/user|전체 User 불러오기|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/User-API#%EC%A0%84%EC%B2%B4-user-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
 |GET	|api/issue/:issue_id/assignee|Issue의 Assignee 불러오기|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Assingnee-API#issue%EC%9D%98-assignee-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
 |GET	|api/issue/:issue_id/assignee/:assignee_id|단일 Assignee 불러오기|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Assingnee-API#%EB%8B%A8%EC%9D%BC-assignee-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
 |POST	|api/issue/:issue_id/assignee|Issue에 Assignee 추가|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Assingnee-API#issue%EC%97%90-assignee-%EC%B6%94%EA%B0%80)
