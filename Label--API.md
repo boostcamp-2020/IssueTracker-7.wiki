@@ -14,12 +14,12 @@
 status: 200
 ```
 {
-    labels: [
+    [
         {
             id: 1,
             name: 'frontend',
-            color: ''#000000',
-            description: ''
+            description: '',
+            color: ''#000000'
         }
     ]
 }
