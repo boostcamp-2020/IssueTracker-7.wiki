@@ -7,6 +7,11 @@
 |POST	|api/auth/apple|애플 로그인 및 회원가입|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Auth-API#%EC%95%A0%ED%94%8C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%B0%8F-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85--%EB%B3%B4%EB%A5%98)
 |GET	|api/auth/token|토큰 발급|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Auth-API#%ED%86%A0%ED%81%B0)
 
+### User
+|메소드|경로|설명|링크|
+|-|-|-|-|
+|GET	|api/user|전체 User 불러오기|[링크추가]()
+
 ### Issue
 |메소드|경로|설명|링크|
 |-|-|-|-|
@@ -28,7 +33,7 @@
 ### Assignee
 |메소드|경로|설명|링크|
 |-|-|-|-|
-|GET	|api/assignee|전체 Assignee 불러오기|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Assingnee-API#%EC%A0%84%EC%B2%B4-assignee-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
+|GET	|api/user|전체 User 불러오기|[링크추가]()
 |GET	|api/issue/:issue_id/assignee|Issue의 Assignee 불러오기|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Assingnee-API#issue%EC%9D%98-assignee-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
 |GET	|api/issue/:issue_id/assignee/:assignee_id|단일 Assignee 불러오기|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Assingnee-API#%EB%8B%A8%EC%9D%BC-assignee-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
 |POST	|api/issue/:issue_id/assignee|Issue에 Assignee 추가|[링크](https://github.com/boostcamp-2020/IssueTracker-7/wiki/Assingnee-API#issue%EC%97%90-assignee-%EC%B6%94%EA%B0%80)
