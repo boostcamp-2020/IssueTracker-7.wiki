@@ -8,14 +8,20 @@
 
 참고링크: [링크](https://github.com/uxight/swift-style-guide#correctness)
 
-- 1. **final:** final 이 붙지 않은 경우 메서드 테이블에서 찾아보고 호출하기 때문에 오버헤드 발생하는 반면, final 이 붙은 클래스의 메서드는 스태틱 디스패치가 되어 바로 호출
+- A. **final:** final 이 붙지 않은 경우 메서드 테이블에서 찾아보고 호출하기 때문에 오버헤드 발생하는 반면, final 이 붙은 클래스의 메서드는 스태틱 디스패치가 되어 바로 호출
   - 한글: [링크](https://mildwhale.github.io/2020-01-31-increasing-performance-by-reducing-dynamic-dispatch/)
-  - 스택오버플로: [링크](https://stackoverflow.com/questions/46049783/what-is-the-difference-between-final-class-and-class/46050573)
+  - 스택오버플로우: [링크](https://stackoverflow.com/questions/46049783/what-is-the-difference-between-final-class-and-class/46050573)
 
-- return 하는 메소드를 명명할 때 get 이 필요한 경우 getData() 대신 **data() 로 명사형** 을 쓰기
-- 프로퍼티 선언 시, **let dic: [String: String] = [:]**  로 쓰기
+- B. 반환 값이 있는 메소드를 명명할 때는 getData() 대신 **data() 로 명사형**으로 작성하는 것을 지향한다.
+ 
+- C. 딕셔너리 혹은 배열 타입의 프로퍼티 선언 시, 타입을 명시해주고, 빈 배열이나 빈딕셔너리 값을 할당하는 형태를 지향한다.
+  - 🙆 : `let dictionary : [Int: String] = [:]` / `let array : [String] = []** 형태를 사용한다.`
+  - 🙅 :  `let dictionary = [Int: String]()` / `let array = [String]()`
 
+- D. `// MARK : -`, `// TODO:`, `// FIXME:` 를 적극 활용한다.
+  - 참고 링크: https://stackoverflow.com/a/35963262
 
+- E. 클래스, 함수, 익스텐션, 프로토콜 블럭 내의 빈 줄을 띄운다. 이 편이 코드가 너무 응집되어 있는 느낌을 줄일 수 있다.  
 
 ## 2020/10/27 
 
