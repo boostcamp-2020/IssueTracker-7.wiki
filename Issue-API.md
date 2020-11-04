@@ -8,12 +8,9 @@
 
 Request
 ```
+// 자세한 사항은 github에서 filter 추가 시 상단 페이지에 표시되는 url 참고
 param {
-    milestone_id: 1,
-    author_id: 1,
-    label_id: 1,
-    assignee_id:1,
-    is_filter: ENUM(open, closed, yours, assign, mentioning)
+    q: is:open is:issue author:domino8788 label:"🔙 backend" ...
 }
 ```
 
@@ -25,6 +22,7 @@ status: 200
         {
             id: 1,
             title: "README 문서 작성",
+            status: ENUM(open, closed),
             milestone: {
                 title: "1주차 릴리즈",
                 due_date: '2020-11-01',
@@ -33,22 +31,27 @@ status: 200
             author:{
                 id: 1,
                 user_id:"camper",
+                photo_url: 'http://`~',
+                type: "github"
             },
-            status: ENUM(open, closed)
             labels: [{
                 id: 1,
                 name: "feature",
                 description: "기능",
                 color: "#465656"
             }]
-            assignees: [
+            assignors: [
             {
-                id:1,
-                user_id: "camper1",
+                id: 1,
+                user_id:"camper",
+                photo_url: 'http://`~',
+                type: "github"
             },
             {
                 id: 2,
                 user_id:"camper2",
+                photo_url: 'http://`~',
+                type: "github"
             }]
         }
     ], ...
@@ -70,33 +73,39 @@ status: 200
 status: 200
 ```
 {
-    id: 1,
-    title: "README 문서 작성",
-    milestone: {
-        title: "1주차 릴리즈",
-        due_date: '2020-11-01',
-        description: "1주차 릴리즈에 대한 milestone"
-    },
-    author:{
-        id: 1,
-        user_id:"camper",
-    },
-    status: ENUM(open, closed)
-    labels: [{
-        id: 1,
-        name: "feature",
-        description: "기능",
-        color: "#465656"
-    }]
-    assignees: [
-    {
-        id:1,
-        user_id: "camper1",
-    },
-    {
-        id: 2,
-        user_id:"camper2",
-    }]
+            id: 1,
+            title: "README 문서 작성",
+            status: ENUM(open, closed),
+            milestone: {
+                title: "1주차 릴리즈",
+                due_date: '2020-11-01',
+                description: "1주차 릴리즈에 대한 milestone"
+            },
+            author:{
+                id: 1,
+                user_id:"camper",
+                photo_url: 'http://`~',
+                type: "github"
+            },
+            labels: [{
+                id: 1,
+                name: "feature",
+                description: "기능",
+                color: "#465656"
+            }]
+            assignors: [
+            {
+                id: 1,
+                user_id:"camper",
+                photo_url: 'http://`~',
+                type: "github"
+            },
+            {
+                id: 2,
+                user_id:"camper2",
+                photo_url: 'http://`~',
+                type: "github"
+            }]
 }
 ```
 
