@@ -40,7 +40,7 @@ status: 200
                 description: "기능",
                 color: "#465656"
             }]
-            assignors: [
+            assignees: [
             {
                 id: 1,
                 user_id:"camper",
@@ -93,7 +93,7 @@ status: 200
                 description: "기능",
                 color: "#465656"
             }]
-            assignors: [
+            assignees: [
             {
                 id: 1,
                 user_id:"camper",
