@@ -134,7 +134,7 @@ status: 200
     title: "새로운 이슈",
     milestone_id:1,
     author_id:1,
-    status: "open"
+    status: ENUM("open", "closed")
 }
 ```
 
@@ -150,6 +150,7 @@ status: 200
 body
 {
     title: "변경된 이슈",
+    status: ENUM("open", "closed")
 }
 ```
 
@@ -161,7 +162,7 @@ status: 200
     title: "변경된 이슈",
     milestone_id:1,
     author_id:1,
-    status: "open"
+    status: ENUM("open", "closed")
 }
 ```
 
