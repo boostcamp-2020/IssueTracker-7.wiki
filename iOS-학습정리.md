@@ -162,3 +162,12 @@ layoutIfNeeded()
 3. https://ontheswift.tistory.com/20
 4. https://medium.com/@varunrathi28/ios-setneedslayout-vs-layoutifneeded-ceb1c8335abe
 ---
+
+
+2020/11/05
+
+#### 두 번의 병합(merge) 충돌
+pull 할 시 자동병합 실패 메시지가 뜨면서 프로젝트가 안들어가지고 같은 파일들이 2개씩 생겨서 당황했는데, 아마 두 브랜치의 파일들이 각각 적재된 것으로 보입니다.
+신경쓰지 않고 conflict 난 파일만 수정한 다음 git add [해당 파일] or 소스트리에서 confict 아이콘이 있는 파일을 체크해서 스테이징 영역에 넣어서 커밋하면
+해결할 수 있습니다. 현재 브랜치에 새로 추가된 파일이나 변경사항들은 나머지 conflict 나지 않은 것들이므로 이미 알아서 스테이징 영역에 들어와있습니다. 즉 따로 스테이징
+영역에 추가하지 않아도 됩니다.
