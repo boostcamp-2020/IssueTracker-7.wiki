@@ -48,7 +48,7 @@
 | 2020/10/30 | 🔥[ log](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#20201030) | -   |
 | 2020/11/02 | 🔥[ log](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#20201102)  | 🌯 [wrap-up](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-Wrap-up#2020%EB%85%84-11%EC%9B%94-2%EC%9D%BC%EC%9D%84-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EC%A7%93%EA%B3%A0)   |
 | 2020/11/03 | 🔥[ log](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#20201103)  | 🌯 [wrap-up](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-Wrap-up#2020%EB%85%84-11%EC%9B%94-3%EC%9D%BC%EC%9D%84-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EC%A7%93%EA%B3%A0)   |
-| 2020/11/04 | 🔥[ log](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#20201104)  | 🌯 [wrap-up](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-Wrap-up#2020%EB%85%84-11%EC%9B%94-3%EC%9D%BC%EC%9D%84-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EC%A7%93%EA%B3%A0-1)   |
+| 2020/11/04 | 🔥[ log](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#20201104)  | 🌯 [wrap-up](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-Wrap-up#2020%EB%85%84-11%EC%9B%94-4%EC%9D%BC%EC%9D%84-%EB%A7%88%EB%AC%B4%EB%A6%AC-%EC%A7%93%EA%B3%A0)   |
 | 2020/11/05 | 🔥[ log](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#20201105)  | 🌯 [wrap-up]()   |
 | 2020/11/06 | 🔥[ log]()  | -  |
 
