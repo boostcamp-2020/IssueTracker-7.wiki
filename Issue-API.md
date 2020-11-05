@@ -53,6 +53,7 @@ status: 200
                 photo_url: 'http://`~',
                 type: "github"
             }]
+
         }
     ], ...
 }
@@ -73,39 +74,17 @@ status: 200
 status: 200
 ```
 {
-            id: 1,
-            title: "README 문서 작성",
-            status: ENUM(open, closed),
-            milestone: {
-                title: "1주차 릴리즈",
-                due_date: '2020-11-01',
-                description: "1주차 릴리즈에 대한 milestone"
-            },
-            author:{
-                id: 1,
-                user_id:"camper",
-                photo_url: 'http://`~',
-                type: "github"
-            },
-            labels: [{
-                id: 1,
-                name: "feature",
-                description: "기능",
-                color: "#465656"
-            }]
-            assignees: [
-            {
-                id: 1,
-                user_id:"camper",
-                photo_url: 'http://`~',
-                type: "github"
-            },
-            {
-                id: 2,
-                user_id:"camper2",
-                photo_url: 'http://`~',
-                type: "github"
-            }]
+    "id": 1,
+    "title": "README 문서 작성",
+    "status": ENUM(open, closed),
+    "created_at": "2020-10-28 00:00:00",
+    "updated_at": "2020-11-04 16:03:10",
+    "author": {
+        "id": 5,
+        "user_id": "camper",
+        "photo_url": 'http://`~',
+        "type": "github"
+    }
 }
 ```
 
