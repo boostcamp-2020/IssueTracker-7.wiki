@@ -6,7 +6,7 @@
 | -------- | -------- | -------- |
 | get     | api/issue |전체 Issue 불러오기	|
 
-Request
+### Request
 ```
 // 자세한 사항은 github에서 filter 추가 시 상단 페이지에 표시되는 url 참고
 param {
@@ -14,7 +14,7 @@ param {
 }
 ```
 
-Response
+### Response
 status: 200
 ```
 {
@@ -23,23 +23,14 @@ status: 200
             id: 1,
             title: "README 문서 작성",
             status: ENUM(open, closed),
-            milestone: {
-                title: "1주차 릴리즈",
-                due_date: '2020-11-01',
-                description: "1주차 릴리즈에 대한 milestone"
-            },
-            author:{
-                id: 1,
-                user_id:"camper",
-                photo_url: 'http://`~',
-                type: "github"
-            },
+            created_at: '2020-10-28 00:00:00',
+            updated_at: '2020-11-04 16-03-10',
             labels: [{
                 id: 1,
                 name: "feature",
                 description: "기능",
                 color: "#465656"
-            }]
+            }],
             assignees: [
             {
                 id: 1,
@@ -52,10 +43,35 @@ status: 200
                 user_id:"camper2",
                 photo_url: 'http://`~',
                 type: "github"
+            }],
+            author:{
+                id: 1,
+                user_id:"camper",
+                photo_url: 'http://`~',
+                type: "github"
+            },
+            milestone: {
+                id: 1,
+                title: "1주차 릴리즈",
+                due_date: '2020-11-01',
+                description: "1주차 릴리즈에 대한 milestone"
+            },
+            "comments": [
+            {
+                "id": 1,
+                "content": "comment 테스트",
+                "created_at": "2020-10-20 00:00:00",
+                "updated_at": "2020-10-20 00:00:00",
+                "user_id": 1,
+                "mentions": {
+                    "id": 1,
+                    "user_id": "12322445",
+                    "photo_url": null,
+                    "type": "github"
+                }
             }]
-
-        }
-    ], ...
+        },...
+    ]
 }
 ```
 
