@@ -123,7 +123,7 @@ status: 200
 ## Issue의 label 불러오기
 | 메소드 | 경로 | 설명 |
 | -------- | -------- | -------- |
-|get     | api/issue/:issue_id|Issue의 label 불러오기    |
+|get     | api/issue/:issue_id/label|Issue의 label 불러오기    |
 
 ### Request
 ```
@@ -156,7 +156,7 @@ status: 200
 ## Issue에 label 추가
 | 메소드 | 경로 | 설명 |
 | -------- | -------- | -------- |
-|post     | api/issue/:issue_id|Issue의 label 추가    |
+|post     | api/issue/:issue_id/label|Issue의 label 추가    |
 
 ### Request
 ```
@@ -179,7 +179,7 @@ status: 200
 ## Issue의 label 삭제
 | 메소드 | 경로 | 설명 |
 | -------- | -------- | -------- |
-|delete     | api/issue/:issue_id|Issue의 label 삭제    |
+|delete     | api/issue/:issue_id/label/:label_id|Issue의 label 삭제    |
 
 ### Request
 ```
