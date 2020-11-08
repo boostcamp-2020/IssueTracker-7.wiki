@@ -116,7 +116,7 @@ status: 200
 body
 {
     title: "새로운 이슈",
-    milestod_id: 1,
+    mileston_id: 1,
     author_id: 1,
 }
 ```
