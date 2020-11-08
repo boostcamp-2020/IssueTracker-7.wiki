@@ -18,12 +18,14 @@ status: 200
         {
             id: 1,
             title: '1주차',
-            due_date: 2020-11-03
+            due_date: 2020-11-03,
+            description: '1차 릴리즈'
         },
         {
             id: 2,
             title: '2주차',
-            due_date: 2020-11-10
+            due_date: 2020-11-10,
+            description: '2차 릴리즈'
         }
     ]
 }
@@ -50,7 +52,8 @@ body
 status: 200
 ```
 {
-    status: 'ok'
+    title: '3주차',
+    due_date: 2020-11-17
 }
 ```
 
@@ -66,7 +69,8 @@ status: 200
 body
 {
     title: '3주차',
-    due_date: 2020-11-17
+    due_date: '2020-11-17'
+    description: '3차 릴리즈'
 }
 ```
 
@@ -74,7 +78,9 @@ body
 status: 200
 ```
 {
-    status: 'ok'
+    title: '3주차',
+    due_date: '2020-11-17'
+    description: '3차 릴리즈'
 }
 ```
 
@@ -93,7 +99,7 @@ status: 200
 status: 200
 ```
 {
-    status: 'ok'
+    message: '삭제 되었습니다.'
 }
 ```
 
@@ -116,12 +122,15 @@ status: 200
         {
             id: 1
             title: '1주차',
-            due_date: 2020-11-03
+            due_date: '2020-11-03'
+            description: '1차 릴리즈'
+            
         }, 
         {
             id: 2
             title: '2주차',
-            due_date: 2020-11-10
+            due_date: '2020-11-10'
+            description: '2차 릴리즈'
         }
     ]
 }
@@ -133,21 +142,17 @@ status: 200
 ## Issue에 Milestone 추가
 | 메소드 | 경로 | 설명 |
 | -------- | -------- | -------- |
-|post     | api/issue/:issue_id/milestone |Issue에 Milestone 추가	|
+|post     | api/issue/:issue_id/milestone/:milestone_id |Issue에 Milestone 추가	|
 
 ### Request
 ```
-body
-{
-    milestone_id: 1
-}
 ```
 
 ### Response
 status: 200
 ```
 {
-    status: 'ok'
+    message: 'success'
 }
 ```
 
@@ -166,7 +171,7 @@ status: 200
 status: 200
 ```
 {
-    status: 'ok'
+    message: 'success'
 }
 ```
 
