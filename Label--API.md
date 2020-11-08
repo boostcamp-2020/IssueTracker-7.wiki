@@ -41,6 +41,7 @@ status: 200
 status: 200
 ```
 {
+    id: 1,
     name: 'frontend',
     color: '#000000',
     description: 'text'
@@ -58,6 +59,7 @@ status: 200
 ```
 body 
 {
+    id: 1,
     name: 'backend',
     description: 'text',
     color: '#cccccc',
@@ -83,6 +85,7 @@ status: 200
 ```
 body 
 {
+    id: 1,
     name: 'feature',
     description: 'text',
     color: '#eeeeee',
@@ -158,10 +161,6 @@ status: 200
 
 ### Request
 ```
-body
-{
-    label_id: 1
-}
 ```
 
 ### Response
@@ -181,10 +180,6 @@ status: 200
 
 ### Request
 ```
-body
-{
-    label_id: 1
-}
 ```
 
 ### Response
