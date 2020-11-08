@@ -41,7 +41,6 @@ status: 200
 status: 200
 ```
 {
-    id: 1,
     name: 'frontend',
     color: '#000000',
     description: 'text'
@@ -84,7 +83,6 @@ status: 200
 ```
 body 
 {
-    id: '2'
     name: 'feature',
     description: 'text',
     color: '#eeeeee',
