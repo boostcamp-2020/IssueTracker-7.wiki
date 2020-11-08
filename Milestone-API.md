@@ -163,7 +163,7 @@ status: 200
 ## Issue에 Milestone 삭제
 | 메소드 | 경로 | 설명 |
 | -------- | -------- | -------- |
-|delete     | api/issue/:issue_id/milestone/:milestone_id |Issue에 Milestone 삭제	|
+|delete     | api/issue/:issue_id/milestone|Issue에 Milestone 삭제	|
 
 ### Request
 ```
