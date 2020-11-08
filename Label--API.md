@@ -157,7 +157,7 @@ status: 200
 ## Issue에 label 추가
 | 메소드 | 경로 | 설명 |
 | -------- | -------- | -------- |
-|post     | api/issue/:issue_id/label|Issue의 label 추가    |
+|post     | api/issue/:issue_id/label|Issue에 label 추가    |
 
 ### Request
 ```
