@@ -45,6 +45,7 @@ body
 {
     title: '3주차',
     due_date: 2020-11-17
+    description: '3차 릴리즈'
 }
 ```
 
@@ -54,6 +55,7 @@ status: 200
 {
     title: '3주차',
     due_date: 2020-11-17
+    description: '3차 릴리즈'
 }
 ```
 
