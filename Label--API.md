@@ -78,7 +78,7 @@ status: 200
 ## label 수정
 | 메소드 | 경로 | 설명 |
 | -------- | -------- | -------- |
-|put     | api/label:label_id|label 수정    |
+|put     | api/label/:label_id|label 수정    |
 
 ### Request
 ```
@@ -104,7 +104,7 @@ status: 200
 ## label 삭제
 | 메소드 | 경로 | 설명 |
 | -------- | -------- | -------- |
-|delete     | api/label:label_id|label 삭제    |
+|delete     | api/label/:label_id|label 삭제    |
 
 ### Request
 ```
