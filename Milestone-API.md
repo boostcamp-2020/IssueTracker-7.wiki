@@ -53,6 +53,7 @@ body
 status: 200
 ```
 {
+    id: 3,
     title: '3주차',
     due_date: 2020-11-17
     description: '3차 릴리즈'
@@ -80,6 +81,7 @@ body
 status: 200
 ```
 {
+    id : 3,
     title: '3주차',
     due_date: '2020-11-17'
     description: '3차 릴리즈'
