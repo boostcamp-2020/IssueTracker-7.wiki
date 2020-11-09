@@ -14,20 +14,12 @@
 status: 200
 ```
 {
-    [
         {
             id: 1,
             title: '1주차',
             due_date: 2020-11-03,
             description: '1차 릴리즈'
-        },
-        {
-            id: 2,
-            title: '2주차',
-            due_date: 2020-11-10,
-            description: '2차 릴리즈'
         }
-    ]
 }
 ```
 
