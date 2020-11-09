@@ -150,7 +150,7 @@ status: 200
 status: 200
 ```
 {
-    status: "ok"   
+    message: "success"   
 }
 ```
 
