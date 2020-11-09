@@ -17,11 +17,13 @@ status: 200
    [
        {
            id:1,
-           user_id: camper1
+           user_id: camper1,
+           photo_url: "https://avatars2.githubusercontent.com/u/61
        },
        {
            id:2,
-           user_id: camper2
+           user_id: camper2,
+           photo_url: "https://avatars2.githubusercontent.com/u/61
        }
    ]
 }
@@ -45,11 +47,13 @@ status: 200
    [
        {
            id:1,
-           user_id: camper1
+           user_id: camper1,
+           photo_url: "https://avatars2.githubusercontent.com/u/61
        },
        {
            id:2,
-           user_id: camper2
+           user_id: camper2,
+           photo_url: "https://avatars2.githubusercontent.com/u/61
        }
    ]
 }
@@ -72,7 +76,8 @@ status: 200
 { 
    {
        id:1,
-       user_id: camper1
+       user_id: camper1,
+           photo_url: "https://avatars2.githubusercontent.com/u/61
    },
 }
 ```
