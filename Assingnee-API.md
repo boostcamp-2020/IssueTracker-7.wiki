@@ -104,7 +104,12 @@ body
 status: 200
 ```
 { 
-   message: 'success'
+   {
+       id:1,
+       user_id: camper1,
+       photo_url: "https://avatars2.githubusercontent.com/u/61,
+       user_has_issue: {...}
+   }
 }
 ```
 
