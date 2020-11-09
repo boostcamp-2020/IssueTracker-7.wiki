@@ -21,19 +21,21 @@ status: 200
         {
             id: 1,
             content: "이슈 등록 시 입려한 comment",
-            update_at: "2020-11-01 18:13:00",
+            updated_at: "2020-11-01 18:13:00",
             mentions: {
                 id: 1,
                 user_id:"camper",
+                photo_url: "https://avatars2.githubusercontent.com/u/61968474?v=4"
             }            
         },
         {
             id: 2,
             content: "새로운 이슈에 달린 comment",
-            update_at: "2020-11-01 19:13:00",
+            updated_at: "2020-11-01 19:13:00",
             mentions: {
                 id: 2,
-                user_id:"camper2"
+                user_id:"camper2",
+            photo_url: "https://avatars2.githubusercontent.com/u/61968474?v=4"
             }
         }
     ]
@@ -59,10 +61,11 @@ status: 200
     {
         id: 1,
         content: "이슈 등록 시 입려한 comment",
-        update_at: "2020-11-01 18:13:00",
+        updated_at: "2020-11-01 18:13:00",
         mentions: {
             id: 1,
             user_id:"camper",
+            photo_url: "https://avatars2.githubusercontent.com/u/61968474?v=4"
         }            
     },
 }
@@ -91,10 +94,11 @@ status: 200
     {
         id: 1,
         content: "이슈 등록 시 입려한 comment",
-        update_at: "2020-11-01 18:13:00",
+        updated_at: "2020-11-01 18:13:00",
         mentions: {
             id: 1,
             user_id:"camper",
+            photo_url: "https://avatars2.githubusercontent.com/u/61968474?v=4"
         }            
     },
 }
@@ -121,10 +125,11 @@ status: 200
     {
         id: 1,
         content: "수정한 comment",
-        update_at: "2020-11-01 19:16:00",
+        updated_at: "2020-11-01 19:16:00",
         mentions: {
             id: 1,
             user_id:"camper",
+            photo_url: "https://avatars2.githubusercontent.com/u/61968474?v=4"
         }            
     },
 }
