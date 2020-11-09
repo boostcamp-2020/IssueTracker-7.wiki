@@ -77,7 +77,8 @@ status: 200
    {
        id:1,
        user_id: camper1,
-           photo_url: "https://avatars2.githubusercontent.com/u/61
+       photo_url: "https://avatars2.githubusercontent.com/u/61,
+       user_has_issue: {...}
    },
 }
 ```
@@ -103,7 +104,7 @@ body
 status: 200
 ```
 { 
-   status:'ok'
+   message: 'success'
 }
 ```
 
@@ -124,7 +125,7 @@ status: 200
 status: 200
 ```
 { 
-   status:'ok'
+   message: 'success'
 }
 ```
 <hr>
