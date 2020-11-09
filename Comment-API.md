@@ -60,7 +60,7 @@ status: 200
         id: 1,
         content: "이슈 등록 시 입려한 comment",
         update_at: "2020-11-01 18:13:00",
-        user: {
+        mentions: {
             id: 1,
             user_id:"camper",
         }            
@@ -92,7 +92,7 @@ status: 200
         id: 1,
         content: "이슈 등록 시 입려한 comment",
         update_at: "2020-11-01 18:13:00",
-        user: {
+        mentions: {
             id: 1,
             user_id:"camper",
         }            
@@ -122,7 +122,7 @@ status: 200
         id: 1,
         content: "수정한 comment",
         update_at: "2020-11-01 19:16:00",
-        user: {
+        mentions: {
             id: 1,
             user_id:"camper",
         }            
