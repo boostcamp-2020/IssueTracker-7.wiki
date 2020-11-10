@@ -18,13 +18,13 @@ status: 200
         {
             id: 1,
             user_id: 'ahnsoheee',
-            photo_url: 'https://avatars2.githubusercontent.com/u/61968474?v=4,
+            photo_url: 'https://avatars2.githubusercontent.com/u/61968474?v=4',
             type: 'github'
         }, 
         {
             id: 2,
             user_id: 'user2',
-            photo_url: 'https://avatars2.githubusercontent.com/u/61968474?v=4,
+            photo_url: 'https://avatars2.githubusercontent.com/u/61968474?v=4',
             type: 'github'
         },
     ], ...
