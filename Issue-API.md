@@ -115,9 +115,11 @@ status: 200
 ```
 body
 {
-    title: "새로운 이슈",
-    milestone_id: 1,
-    author_id: 1,
+    title: "새로운 이슈", // not null
+    milestone_id: 1, // nullable
+    content: 'new content', //not null
+    label_id_list: [1,2,3], //nullable
+    assignee_id_list: [1,2,3], //nullable
 }
 ```
 
@@ -130,6 +132,14 @@ status: 200
     milestone_id:1,
     author_id:1,
     status: ENUM("open", "closed")
+    created_at: "2020-10-28 00:00:00",
+    updated_at: "2020-11-04 16:03:10",
+    author: {
+        id: 5,
+        user_id: "camper",
+        photo_url: 'http://`~',
+        type: "github"
+    }
 }
 ```
 
