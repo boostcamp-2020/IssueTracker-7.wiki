@@ -167,7 +167,10 @@ status: 200
 status: 200
 ```
 { 
-    status: 'ok'
+    issueId: 1,
+    labelId: 6,
+    createAt: "2020-11-08T15:14:16.618Z",
+    updatedAt: "2020-11-08T15:14:16.618Z"
 }
 ```
 
@@ -186,7 +189,7 @@ status: 200
 status: 200
 ```
 { 
-    status: 'ok'
+    message: 'success'
 }
 ```
 
