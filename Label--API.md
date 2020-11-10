@@ -69,7 +69,12 @@ body
 status: 200
 ```
 {
-    status: 'ok'
+    id: 12
+    name: "frontend"
+    color: "#cccccc"
+    description: "text"
+    createdAt: "2020-11-10T14:01:30.524Z"
+    updatedAt: "2020-11-10T14:01:30.524Z"
 }
 ```
 
@@ -94,7 +99,10 @@ body
 status: 200
 ```
 {
-    status: 'ok'
+    id: 12
+    name: "feature"
+    color: "#eeeeee"
+    description: "text"
 }
 ```
 
@@ -113,7 +121,7 @@ status: 200
 status: 200
 ```
 {
-    status: 'ok'
+     message: '삭제 되었습니다.'
 }
 ```
 
