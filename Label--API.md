@@ -20,6 +20,11 @@ status: 200
             name: 'frontend',
             description: '',
             color: ''#000000'
+        },{
+            id: 2,
+            name: 'backend',
+            description: '',
+            color: ''#ffffff'
         }
     ]
 }
@@ -99,7 +104,7 @@ body
 status: 200
 ```
 {
-    id: 12
+    id: 1
     name: "feature"
     color: "#eeeeee"
     description: "text"
