@@ -104,10 +104,11 @@ body
 status: 200
 ```
 {
-    id: 1
-    name: "feature"
-    color: "#eeeeee"
-    description: "text"
+    id: 11, 
+    name: "feature", 
+    description: "text", 
+    color: "#eeeeee", 
+    updatedAt: "2020-11-10T14:32:38.214Z"
 }
 ```
 
