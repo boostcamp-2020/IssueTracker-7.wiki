@@ -174,7 +174,7 @@ status: 200
 ### Request
 ```
 body: {
-    label_name: 'frontend'
+    label_id: 1
 }
 ```
 
