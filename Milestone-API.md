@@ -14,12 +14,36 @@
 status: 200
 ```
 {
+    [
         {
             id: 1,
             title: '1주차',
             due_date: 2020-11-03,
             description: '1차 릴리즈'
-        }
+            issues: [
+                {
+                    "id": 1,
+                    "title": "회원가입 기능 구현",
+                    "status": "closed"
+                },
+                {
+                    "id": 2,
+                    "title": "로그인 기능 구현",
+                    "status": "open"
+                },
+                {
+                    "id": 3,
+                    "title": "로그아웃 기능 구현",
+                    "status": "closed"
+                },
+                {
+                    "id": 4,
+                    "title": "로그인 페이지 구현",
+                    "status": "open"
+                },
+            ]
+        }, 
+    ...]
 }
 ```
 
@@ -114,10 +138,32 @@ status: 200
 status: 200
 ```
 {
-   id: 1
-   title: '1주차',
-   due_date: '2020-11-03'
-   description: '1차 릴리즈'
+    id: 1,
+    title: '1주차',
+    due_date: 2020-11-03,
+    description: '1차 릴리즈'
+    issues: [
+        {
+            "id": 1,
+            "title": "회원가입 기능 구현",
+            "status": "closed"
+        },
+        {
+            "id": 2,
+            "title": "로그인 기능 구현",
+            "status": "open"
+        },
+        {
+            "id": 3,
+            "title": "로그아웃 기능 구현",
+            "status": "closed"
+        },
+        {
+            "id": 4,
+            "title": "로그인 페이지 구현",
+            "status": "open"
+        },
+    ]
 }
 ```
 
