@@ -64,7 +64,7 @@ status: 200
 ```
 body 
 {
-    name: 'backend',
+    name: 'frontend',
     description: 'text',
     color: '#cccccc',
 }
