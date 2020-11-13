@@ -1,6 +1,4 @@
-## web 학습정리
-
-### Backend
+## Backend
 
 <details>
 <summary>OAuth</summary>
@@ -53,9 +51,10 @@
 
 </details>
 
-<details>
 
-### Frontend
+## Frontend
+
+<details>
 
 <summary>아토믹 디자인</summary>
 
