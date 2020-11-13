@@ -23,7 +23,7 @@
 
 - E. 클래스, 함수, 익스텐션, 프로토콜 블럭 내에 첫줄을 띄운다. 이 편이 코드가 너무 응집되어 있는 느낌을 줄일 수 있다.  
 
-## 2020/10/27 
+## 📕 개별 정리
 
 - **카카오의 OAuth 구현 방법**
   - [링크](https://developers.kakao.com/docs/latest/ko/kakaologin/common)
@@ -49,8 +49,6 @@
     UserDefaults vs keychain
 
 
-## 2020/10/28
-
 - **escaping closure 꿀팁**
   1. non-escaping closure 로 선언한 completionhandler 를 escaping closure 에(URLsession 의 콜백블록같은) 넣으면
 Escaping closure captures non-escaping parameter 'completionHandler' 라면서 컴파일 에러가 발생한다.
@@ -61,8 +59,6 @@ Escaping closure captures non-escaping parameter 'completionHandler' 라면서 �
   1. [링크](https://unnnyong.me/2020/05/11/swift-property-wrapper-%EA%B7%B8%EB%A6%AC%EA%B3%A0-userdefaults%EC%97%90%EC%84%9C%EC%9D%98-%ED%99%9C%EC%9A%A9/)
   2. Property wrapper 를 활용하면 여러 class 혹은 struct 에서 반복적으로 해줘야하는 랩핑을 통일할 수가 있다.
 
-
-## 2020/10/29
 
 - **데이터 필터링 client side vs server side**
     - [링크](https://stackoverflow.com/questions/8368002/search-filter-should-i-do-it-client-side-or-server-side)
@@ -97,7 +93,6 @@ let viewController = storyboard.instantiateViewController(withIdentifier: "넘�
 ~~~
 
 
-## 2020/10/30
 - **네트워크 레이어 만들기**
 
 1. 함수에 제네릭을 사용하여 decode 를 GithubOAuthManager 가 아닌 네트워크 레이어 안에서 해줄 수 있게 됐다. 
@@ -133,8 +128,6 @@ Result 예시: [링크](https://eunjin3786.tistory.com/47)
 
 참고한 자료: [링크](https://medium.com/flawless-app-stories/writing-network-layer-in-swift-protocol-oriented-approach-4fa40ef1f908)
 
----
-## 2020/11/02
 
 ### setNeedsLayout(), layoutIfNeeded(), layoutSubviews() 와의 인사 (궁금증이 완전히 해소되지 않아 추후에 야크셰이빙 필요)
 
@@ -161,10 +154,8 @@ layoutIfNeeded()
 2. https://baked-corn.tistory.com/105
 3. https://ontheswift.tistory.com/20
 4. https://medium.com/@varunrathi28/ios-setneedslayout-vs-layoutifneeded-ceb1c8335abe
----
 
 
-## 2020/11/05
 
 #### PR 충돌 해결법
 두 PR 모두 conflict 메시지가 발생해서 conflict 가 난 브랜치에 들어가서 pull 을 하는 방식으로 이를 해결해보고자 했습니다.
