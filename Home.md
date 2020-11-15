@@ -63,7 +63,6 @@
 - wrap-up: 월/화/수/목 퇴근 전 (오늘 하루 회고)
 
 ## 피어세션 📋
-https://github.com/boostcamp-2020/IssueTracker-7/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98#-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98
 | date   |  log |
 |:----------:|:------:|
 | 2020/10/30 | 📃[  1주차](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98#-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98) |
