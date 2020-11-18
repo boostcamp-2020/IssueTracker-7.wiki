@@ -12,7 +12,6 @@
 ## Plans 🎯
 - [기능명세서](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [제품백로그](https://docs.google.com/spreadsheets/d/1mTmKziaLahZUGJlxEswWR5Zc7ixEie7PU8vgeAZcmvk/edit#gid=2044624406)
-- [기획서](https://docs.google.com/presentation/d/1RbICizAN9F1PNU39U-hk9RqQA41oMhTuzDKDGKDMOoc/edit#slide=id.gac2506d875_0_95)
 
 ## Rules 🤝
 - [그라운드 룰](https://github.com/boostcamp-2020/IssueTracker-7/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
